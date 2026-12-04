@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "network": {
+    "name": "MG-CHAIN",
+    "chainId": 7737005,
+    "status": "development",
+    "canonicalSource": "MG_NATIVE_COIN.json and chain.py",
+    "legacyChainIds": [
+      7777
+    ],
+    "note": "Chain ID 7777 is retained only as a legacy value pending verification; do not use it for new connections."
+  },
+  "nativeCurrency": {
+    "name": "MG Coin",
+    "symbol": "MG",
+    "decimals": 18,
+    "totalSupply": 1000000,
+    "genesisSupply": 100000,
+    "assetType": "native",
+    "status": "configuration target; not independently verified on a live network"
+  },
+  "endpoints": {
+    "rpc": null,
+    "explorer": null,
+    "note": "No endpoint is designated until chain identity and live RPC responses are independently verified."
+  },
+  "compatibility": {
+    "legacySymbol": "MGC",
+    "legacyNetworkFile": "mg-network.json",
+    "action": "Do not silently reinterpret legacy MGC addresses or balances as MG. Migrate only after chain and account-state verification."
+  },
+  "consensus": {
+    "configuredLabel": "Phone Proof-of-Lock (PoL)",
+    "status": "unverified; implementation and security review required"
+  }
+}
