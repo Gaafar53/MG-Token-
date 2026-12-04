@@ -28,3 +28,7 @@ __pycache__/
 
 # Local runtime data
 *.log
+
+# Local multi-node test chain copies
+mg_chain_node_*.json
+mg_chain_replica_test.json
