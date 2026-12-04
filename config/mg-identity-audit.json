@@ -1,0 +1,19 @@
+{
+  "network": "MG-CHAIN",
+  "chain_id": 7737005,
+  "currency": "MG",
+  "decimals": 18,
+  "v2_genesis_hash": "50e2c7c2b451b3c90e3cd1bbf2ecaee65ed9ee31dc85cfc9e56487255de11447",
+  "v2_genesis_index": 0,
+  "legacy_configured_genesis": "6cb2386d58e2de1e2ac773ff31953505f06d64bec566beb5592016eb3b400ef",
+  "legacy_chain_id": 7777,
+  "legacy_symbol": "MGC",
+  "total_supply_target": 1000000,
+  "genesis_supply_target": 100000,
+  "genesis_allocation_verified": false,
+  "unsigned_test_transaction_counts_as_transfer": false,
+  "mode": "local_prototype",
+  "canonical_genesis_hash": "50e2c7c2b451b3c90e3cd1bbf2ecaee65ed9ee31dc85cfc9e56487255de11447",
+  "genesis_hash_status": "canonical_local_development",
+  "legacy_genesis_preserved": true
+}

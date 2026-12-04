@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local wallet and key material
+wallet.json
+wallet.dat
+*.pem
+*.key
+*.keystore
+
+# Local transaction and chain data
+transaction.json
+mg_chain_v2.json
+
+# Local backups
+*.backup.json
+*.pre_engine.backup.json
+*.pre_tx_rules.backup.py
+
+# Python test caches
+__pycache__/
+*.py[cod]
+
+# Local source backups
+*.backup.py
+*.pre_*.backup.py
+
+# Local runtime data
+*.log

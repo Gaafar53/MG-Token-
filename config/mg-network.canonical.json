@@ -4,14 +4,14 @@
     "name": "MG-CHAIN",
     "chainId": 7737005,
     "status": "development",
-    "canonicalSource": "MG_NATIVE_COIN.json and chain.py",
+    "canonicalSource": "config/mg-network.canonical.json and mg_chain_v2.json",
     "legacyChainIds": [
       7777
     ],
     "note": "Chain ID 7777 is retained only as a legacy value pending verification; do not use it for new connections.",
-    "genesisHash": "6cb2386d58e2de1e2ac773ff31953505f06d64bec566beb5592016eb3b400ef",
-    "genesisHashStatus": "observed in mg_chain.json and chain.py; not independently validated as a live network genesis",
-    "genesisHashNote": "MG_NATIVE_COIN.json contains a different short hash (6cb238d9f5a1c4e7b8f9a0d1e2c3b4a5); this mismatch is intentionally surfaced and must be reconciled before deployment."
+    "genesisHash": "50e2c7c2b451b3c90e3cd1bbf2ecaee65ed9ee31dc85cfc9e56487255de11447",
+    "genesisHashStatus": "verified against local MG-CHAIN V2 genesis block; canonical for local development only",
+    "genesisHashNote": "Legacy genesis retained for migration audit; V2 genesis is canonical for local development only."
   },
   "nativeCurrency": {
     "name": "MG Coin",
