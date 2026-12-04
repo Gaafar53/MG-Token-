@@ -45,7 +45,7 @@ def main() -> int:
     args = parser.parse_args()
 
     config = load_config()
-    expected_hash = "6cb2386d58e2de1e2ac773ff31953505f06d64bec566beb5592016eb3b400ef"
+    expected_hash = config["network"]["genesisHash"]
     chain_path = Path(args.chain)
     if not chain_path.exists():
         print(f"ERROR: chain file not found: {chain_path}")
@@ -61,6 +61,7 @@ def main() -> int:
     print(f"Network: {config['network']['name']} | Chain ID: {config['network']['chainId']}")
     print(f"Currency: {config['nativeCurrency']['name']} ({config['nativeCurrency']['symbol']})")
     print(f"Blocks inspected: {len(chain) if isinstance(chain, list) else 0}")
+    print("Genesis hash status: " + config["network"].get("genesisHashStatus", "unspecified"))
     if not issues:
         print("PASS: structural checks passed")
         return 0
